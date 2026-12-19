@@ -15,7 +15,8 @@ It is designed for **labs, demos, and development environments** where you need 
 - Updates the **VCN default DHCP options** to direct DNS resolution through the DC.
 - Uses a **user-data bootstrap script** (`mini-ad.sh.template`) to fully automate provisioning.
 - Supports **seed users and groups** via `users.json.template`.
-- Installs a **maxids systemd service** for UID/GID management via LDAP.
+- Installs a **maxids systemd service** on port 80: `/nextids` (next free
+  UID/GID) and `/ca.pem` (the DC's public CA, so clients can trust LDAPS).
 
 ---
 
